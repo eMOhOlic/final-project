@@ -1,0 +1,398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<style type="text/css">
+ul
+{
+	list-style-type:NONE;
+	margin:0px;
+	padding:0px;
+}
+li
+{
+	float:left;
+	padding: 16px 30px;
+}
+
+
+
+#apDiv1 {
+	position:absolute;
+	width:1280px;
+	height:50px;
+	z-index:1;
+	left: -1px;
+	top: 0px;
+	background-color: #FFFFFF;
+}
+#apDiv2 {
+	position:absolute;
+	width:105px;
+	height:34px;
+	z-index:1;
+	left: 40px;
+	top: 8px;
+}
+body {
+	background-color: #F4F4F4;
+}
+#apDiv3 {
+	position:absolute;
+	width:1280px;
+	height:650px;
+	z-index:2;
+	left: 0px;
+	top: 50px;
+	background-color: #FFFFFF;
+}
+#apDiv4 {
+	position:absolute;
+	width:1280px;
+	height:60px;
+	z-index:3;
+	left: 0px;
+	top: 720px;
+	font-family: "Eras Demi ITC";
+}
+#apDiv5 {
+	position:absolute;
+	width:1190px;
+	height:325px;
+	z-index:4;
+	left: 50px;
+	top: 830px;
+}
+#apDiv6 {
+	position:absolute;
+	width:1190px;
+	height:390px;
+	z-index:5;
+	left: 50px;
+	top: 1170px;
+}
+#apDiv7 {
+	position:absolute;
+	width:200px;
+	height:65px;
+	z-index:6;
+	left: 50px;
+	top: 1582px;
+	font-family: "Eras Demi ITC";
+}
+#apDiv8 {
+	position:absolute;
+	width:1190px;
+	height:1320px;
+	z-index:7;
+	left: 50px;
+	top: 1727px;
+}
+#apDiv9 {
+	position:absolute;
+	width:80px;
+	height:65px;
+	z-index:8;
+	left: 50px;
+	top: 3075px;
+	font-family: "Eras Demi ITC";
+}
+#apDiv10 {
+	position:absolute;
+	width:1190px;
+	height:327px;
+	z-index:9;
+	left: 50px;
+	top: 3180px;
+}
+#apDiv11 {
+	position:absolute;
+	width:1190px;
+	height:378px;
+	z-index:10;
+	left: 50px;
+	top: 3530px;
+}
+#apDiv12 {
+	position:absolute;
+	width:1280px;
+	height:320px;
+	z-index:11;
+	left: 0px;
+	top: 4000px;
+}
+#apDiv13 {
+	position:absolute;
+	width:1280px;
+	height:439px;
+	z-index:12;
+	left: 0px;
+	top: 4322px;
+	background-color: #FFFFFF;
+	font-family: "Eras Demi ITC";
+}
+#apDiv14 {
+	position:absolute;
+	width:132px;
+	height:58px;
+	z-index:1;
+	left: 40px;
+	top: 33px;
+	font-family: "Eras Demi ITC";
+}
+#apDiv15 {
+	position:absolute;
+	width:143px;
+	height:233px;
+	z-index:2;
+	left: 40px;
+	top: 95px;
+}
+#apDiv13 #apDiv15 table tr td {
+	font-size: 14px;
+}
+#apDiv16 {
+	position:absolute;
+	width:72px;
+	height:58px;
+	z-index:3;
+	left: 280px;
+	top: 33px;
+}
+#apDiv17 {
+	position:absolute;
+	width:120px;
+	height:77px;
+	z-index:4;
+	left: 280px;
+	top: 95px;
+}
+#apDiv13 #apDiv17 table tr td {
+	font-size: 14px;
+}
+#apDiv18 {
+	position:absolute;
+	width:118px;
+	height:58px;
+	z-index:5;
+	left: 510px;
+	top: 33px;
+}
+#apDiv19 {
+	position:absolute;
+	width:94px;
+	height:85px;
+	z-index:6;
+	left: 510px;
+	top: 95px;
+}
+#apDiv13 #apDiv19 table tr td {
+	font-size: 14px;
+}
+#apDiv20 {
+	position:absolute;
+	width:131px;
+	height:58px;
+	z-index:7;
+	left: 725px;
+	top: 33px;
+}
+#apDiv21 {
+	position:absolute;
+	width:181px;
+	height:86px;
+	z-index:8;
+	left: 725px;
+	top: 95px;
+}
+#apDiv22 {
+	position:absolute;
+	width:191px;
+	height:104px;
+	z-index:9;
+	left: 1035px;
+	top: 95px;
+}
+#apDiv23 {
+	position:absolute;
+	width:1185px;
+	height:80px;
+	z-index:10;
+	left: 30px;
+	top: 355px;
+}
+#apDiv24 {
+	position:absolute;
+	width:200px;
+	height:115px;
+	z-index:13;
+	left: 348px;
+	top: 769px;
+}
+#apDiv25 {
+	position:absolute;
+	width:889px;
+	height:47px;
+	z-index:2;
+	left: 281px;
+	top: 2px;
+}
+</style>
+</head>
+
+<body>
+<div id="apDiv1">
+  <div id="apDiv2"><a href="HOME - recomended.html"><img src="home links/REALME LOGO.JPG" width="100" height="30" /></a></div>
+  <div id="apDiv25" class="ul">
+  <ul>
+  <li>Brand</li>
+  <li>Smartphones</li>
+  <li>GT Master Edition</li>
+  <li>Audio</li>
+  <li>Accesories</li>
+  <li>Support</li>
+  <li>Community</li>
+  </ul>
+  </div>
+</div>
+<div id="apDiv3"></div>
+<div id="apDiv4">
+  <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SmartPhones&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="HOME - Recommended.html">recomended</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="HOME - New launches.html">New Launches</a></h3> 
+  </div>
+<div id="apDiv5">
+  <table width="1190" height="225" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td width="597"><img src="home links/REALME GT.JPG" width="581" height="319" /></td>
+      <td width="593"><img src="home links/REALME C25s.2.JPG" width="591" height="317" /></td>
+    </tr>
+  </table>
+</div>
+<div id="apDiv6">
+  <table width="1190" height="280" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td width="293"><img src="home links/REALME NARZO 50i.JPG" width="288" height="380" /></td>
+      <td width="303"><img src="home links/REALME C21-Y.JPG" width="286" height="383" /></td>
+      <td width="297"><img src="home links/REALME 7 PRO.JPG" width="290" height="379" /></td>
+      <td width="297"><img src="home links/REALME NARZO 30.JPG" width="289" height="377" /></td>
+    </tr>
+  </table>
+</div>
+<div id="apDiv7">
+  <h2>Smart Life</h2>
+</div>
+<div id="apDiv8">
+  <table width="1190" height="1317" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="home links/REALME BAND 2.JPG" width="580" height="310" /></td>
+      <td><img src="home links/REALME MANL.JPG" width="580" height="310" /></td>
+    </tr>
+    <tr>
+      <td><img src="home links/REALME CBC.JPG" width="580" height="310" /></td>
+      <td><img src="home links/REALME MGFS.JPG" width="580" height="310" /></td>
+    </tr>
+    <tr>
+      <td><img src="home links/REALME SMART CAM 360.JPG" width="580" height="310" /></td>
+      <td><img src="home links/REALME BAND.JPG" width="580" height="310" /></td>
+    </tr>
+    <tr>
+      <td><img src="home links/REALME WATCH S.JPG" width="580" height="310" /></td>
+      <td>&nbsp;</td>
+    </tr>
+  </table>
+</div>
+<div id="apDiv9">
+  <h2>Audio</h2>
+</div>
+<div id="apDiv10">
+  <table width="1190" height="324" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td width="599"><img src="home links/REALME BUDS Q2.JPG" width="580" height="310" /></td>
+      <td width="591"><img src="home links/REALME BUDS AIR 2.JPG" width="580" height="310" /></td>
+    </tr>
+  </table>
+</div>
+<div id="apDiv11">
+  <table width="1190" height="365" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td width="300"><img src="home links/REALME BUDS AIR 2 NEO.JPG" width="280" height="375" /></td>
+      <td width="300"><img src="home links/REALME BUDS AIR PRO.JPG" width="280" height="375" /></td>
+      <td width="297"><img src="home links/REAME BUDS Q.JPG" width="285" height="375" /></td>
+      <td width="293"><img src="home links/REALME BUDS AIR NEO.JPG" width="285" height="375" /></td>
+    </tr>
+  </table>
+</div>
+<div id="apDiv12"><img src="home links/DARE TO LEAP POSTER.JPG" width="1280" height="320" /></div>
+<div id="apDiv13">
+  <div id="apDiv14">
+    <h4>Recommended</h4>
+  </div>
+  <div id="apDiv15">
+    <table width="140" height="230" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td><a href="REALME 9I.html">Realme 9i</a></td>
+      </tr>
+      <tr>
+        <td><a href="realme GT.html">GT Master Edition</a></td>
+      </tr>
+      <tr>
+        <td><a href="Narzo 50i.html">Narzo 50i</a></td>
+      </tr>
+      <tr>
+        <td><a href="Realme C25s.html">Realme C25s</a></td>
+      </tr>
+      <tr>
+        <td><a href="Realme C25y.html">Realme C25Y</a></td>
+      </tr>
+      <tr>
+        <td><a href="Narzo 30.html">Narzo 30</a></td>
+      </tr>
+      <tr>
+        <td><a href="Realme 7 Pro.html">Realme 7Pro</a></td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDiv16">
+    <h4>Support</h4>
+  </div>
+  <div id="apDiv17">
+    <table width="114" height="71" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td height="35"><a href="FAQ.html">FAQ</a></td>
+      </tr>
+      <tr>
+        <td><a href="Troubleshooting.html">Troubleshooting</a></td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDiv18">
+    <h4>About realme</h4>
+  </div>
+  <div id="apDiv19">
+    <table width="89" height="81" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td height="38"><a href="ABOUT REALME.html">Our Brand</a></td>
+      </tr>
+      <tr>
+        <td height="43"><a href="ABOUT REALME.html">Newsroom</a></td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDiv20">
+    <h4>Contact realme</h4>
+  </div>
+  <div id="apDiv21">
+    <table width="111" height="81" border="0" cellpadding="0" cellspacing="0">
+      <tr>
+        <td height="37"><a href="WHATSAPP LINK.html">Whatsapp</a></td>
+      </tr>
+      <tr>
+        <td height="40">service.pk@realme.com</td>
+      </tr>
+    </table>
+  </div>
+  <div id="apDiv22"><img src="home links/FOOTER  SLOGO.JPG" width="191" height="104" /></div>
+  <div id="apDiv23"><img src="home links/FOOTER SLOGO 2.JPG" width="1230" height="80" /></div>
+</div>
+</body>
+</html>
